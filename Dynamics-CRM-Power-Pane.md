@@ -1,7 +1,3 @@
-<br>
-<br>
-#Dynamics CRM Power Pane#
-
 The CRM Power Pane is a helper tool designed to integrate with Microsoft Dynamics CRM application and allow you to manipulate forms or perform actions faster throughout the Microsoft Dynamics CRM application.
 
 Dynamics CRM Power Pane is a browser extension that you can provide it from Chrome and Firefox web stores.
